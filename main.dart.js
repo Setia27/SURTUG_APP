@@ -117628,7 +117628,7 @@ B.Wz.prototype={
 M(a){var s=null
 return new B.Fi(A.aN3,"SPT & SPPD SMAN 1 Lembang",B.zK(s,B.aPr(A.bd,s,s,A.fc),!0),!1,s)}}
 B.Fe.prototype={
-aD(){return new B.KE(B.b([],t.b7),new B.Su("ASEP KURNIAWAN, S.Si., M.Pd.","197901112006041006","Penata Tk.I, III/d"),[])}}
+aD(){return new B.KE(B.b([],t.b7),new B.Su("Ani Karolina, S.Pd., M.Pd.","198806302011012001","Pembina, IV/a"),[])}}
 B.KE.prototype={
 aR(){this.b8()
 this.xx()},

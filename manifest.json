@@ -1,11 +1,11 @@
 {
-    "name": "suket_app",
-    "short_name": "suket_app",
+    "name": "surtug_app",
+    "short_name": "surtug_app",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "Surat Keterangan - SMAN 1 Lembang",
+    "description": "Surat Perintah Tugas & SPPD - SMAN 1 Lembang",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
